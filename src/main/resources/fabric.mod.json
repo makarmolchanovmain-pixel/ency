@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "ency",
+	"version": "${version}",
+	"name": "Энциклопедия (Encyclopedia)",
+	"description": "Большая анимированная энциклопедия: все зачарования, эффекты, зелья и еда. Клавиша J, команда /ency или книга.",
+	"authors": ["Макар Молчанов"],
+	"license": "MIT",
+	"icon": "assets/ency/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.ency.Ency"],
+		"client": ["com.ency.client.EncyClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
